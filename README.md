@@ -1,2 +1,2 @@
-# mukhtar-coin
+# index.html
 Official MUKHTAR COIN Website
